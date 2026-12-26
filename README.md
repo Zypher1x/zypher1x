@@ -58,6 +58,3 @@ Currently focused on Python, automation and AI-powered applications.
 &#x20; \<br/>
 &#x20; \<sub>Code is a tool. Creation is the purpose.\</sub>
 \</p>
-
-# |My Web Site|
-https://zypher1x.github.io/home/
